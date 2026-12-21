@@ -1,0 +1,7 @@
+FUND_TRANSFER | source balance 900.00 | pool-1-thread-1
+BILL_PAYMENT | source balance 860.00 | pool-1-thread-2
+CASH_WITHDRAWAL | source balance 800.00 | pool-1-thread-3
+FUND_TRANSFER | source balance 580.00 | pool-1-thread-3
+CASH_WITHDRAWAL | source balance 550.00 | pool-1-thread-1
+BILL_PAYMENT | source balance 535.00 | pool-1-thread-3
+Final balances: A100=820.00, A200=535.00
