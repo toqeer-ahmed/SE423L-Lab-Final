@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="9.3">
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\AdviceException.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\AuditSink.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\BasicStockAdvisor.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\InMemoryStockRepository.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\InsufficientStockException.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\InventoryService.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\LoggingAuditSink.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\Main.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\MovementReceipt.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\MovementType.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\MovementValidator.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\StockAdvisor.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\StockMovement.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\main\java\local\inventory\StockRepository.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\test\java\local\inventory\InventoryIntegrationTest.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\test\java\local\inventory\InventoryServiceTest.java">
+</file>
+<file name="C:\Users\Cyber Lab\Desktop\Lab Final 2023728\Q2\src\test\java\local\inventory\MovementValidatorTest.java">
+</file>
+</checkstyle>
