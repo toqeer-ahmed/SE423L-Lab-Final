@@ -26,9 +26,10 @@ The inventory substitute was approved by the instructor, according to the studen
 - [Class diagram](Q3/docs/class-diagram.md)
 - [JUnit results](Q3/docs/test-results/)
 - [Maven build screenshot](Q3/docs/terminal-demo.png)
+- [VS Code screenshot of transaction output](Q3/docs/vscode-demo.jpg)
 - [Actual transaction output](Q3/docs/demo-run.txt)
 
-The build screenshot shows the successful tests. The text capture shows transaction types and worker names. A terminal screenshot of the transaction output is still needed if the instructor requires that evidence as an image.
+The build screenshot shows the successful tests. The VS Code screenshot displays the recorded transaction output, including worker names.
 
 ## Latest local verification
 
