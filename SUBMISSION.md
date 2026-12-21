@@ -18,7 +18,7 @@ Repository: [SE423L-Lab-Final](https://github.com/toqeer-ahmed/SE423L-Lab-Final)
 - [Quality report](Q2/docs/quality-report.md)
 - [JUnit results](Q2/docs/test-results/)
 
-The inventory example is a substitute. Instructor approval is still needed for it to count toward the original question.
+The inventory substitute was approved by the instructor, according to the student.
 
 ## Q3
 

@@ -1,6 +1,6 @@
 # Q2 — Inventory refactoring demonstration
 
-This is a self-authored inventory example. The Q2 image contained no source code. The example demonstrates the requested Java engineering techniques using stock movements. It does not implement fraud detection or a trained AI model. Confirm with the instructor whether this substitute is acceptable for grading.
+This is a self-authored inventory example. The Q2 image contained no source code. The example demonstrates the requested Java engineering techniques using stock movements. It does not implement fraud detection or a trained AI model. The student confirmed that the instructor approved the substitute.
 
 ## Run
 
